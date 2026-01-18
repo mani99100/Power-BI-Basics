@@ -1,0 +1,87 @@
+Power BI Basics
+
+Q1. What is Power BI and why is it used in businesses?
+
+>	Power BI is Microsoft’s business analytics tool that helps visualize data, share insights, and make informed decisions.
+	Uses: Interactive dashboards, real-time reporting, integration with multiple data sources, and automation of MIS.
+
+Q2. Name and explain the three main components of Power BI.
+
+>	Power BI Desktop – Tool for creating reports and dashboards.
+
+>	Power BI Service (Cloud) – Online platform to publish, share, and collaborate.
+
+>	Power BI Mobile – Mobile app for accessing reports anywhere.
+
+
+Q3. Explain the Power BI workflow.
+
+>	Connect – Import data from sources (Excel, SQL, CSV, etc.).
+
+>	Transform – Clean and shape data using Power Query.
+
+>	Model – Define relationships, measures, and calculations.
+
+>	Visualize – Build dashboards and reports.
+
+>	Share – Publish to Power BI Service for collaboration.
+
+
+Q4. List any four data cleaning tasks in Power Query.
+
+>	Remove duplicates
+
+>	Handle missing values (replace blanks with defaults)
+
+>	Split columns (e.g., Owner Name → First/Last Name)
+
+>	Change data types (text → number, date, etc.)
+
+
+Q5. Step-by-step instructions to load the Real_Estate dataset.
+
+>	Open Power BI Desktop.
+
+>	Click Get Data → Text/CSV.
+
+>	Select Real_Estate_Data_100_Rows.csv.
+
+>	Preview data → Click Transform Data.
+
+>	Use Power Query to clean (fix nulls, split Owner_Name, remove duplicates).
+
+>	Click Close & Apply to load into Power BI.
+
+Q6. Define Data View, Report View, and Model View.
+
+>	Data View – Shows raw tables after transformation.
+
+>	Report View – Used to design visuals, charts, dashboards.
+
+>	Model View – Displays relationships between tables (star schema, joins).
+
+
+Q7. Discuss different data sources Power BI supports.
+
+>	Files: Excel, CSV, XML, JSON
+
+>	Databases: SQL Server, Oracle, MySQL
+
+>	Cloud: Azure, Google BigQuery, Salesforce
+
+>	Online services: SharePoint, Dynamics 365, Web APIs
+
+
+Q8. Split Owner Name into First Name and Last Name.
+	
+	Steps in Power Query:
+
+>	Select Owner_Name column.
+
+>	Go to Split Column → By Delimiter → Space.
+
+	Result:
+
+	First Name (Rahul, Anita, Ramesh…)
+
+	Last Name (Mehta, Sharma, Kumar…)
